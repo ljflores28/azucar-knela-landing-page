@@ -43,7 +43,7 @@ const FormContent: React.FC<PropsFormulario> = ({ setNombre, setFecha, setDescri
       onClick={handleSubmit}
       endIcon={<SiWhatsapp />}
     >
-      Sigamos por WhastApp
+      Sigamos por WhatsApp
     </Button>
   </Stack>
 );
