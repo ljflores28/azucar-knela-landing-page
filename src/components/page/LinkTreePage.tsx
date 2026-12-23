@@ -48,7 +48,7 @@ const LinkTreePage : React.FC = () => {
             <h1 className="text-sm font-merriweather">
                 🍰 Pastelería take away / tortas personalizadas 🍰 
                 <strong className="block "> Consultas por WhatsApp de Lu a Vie de 10 a 19hs y Sáb de 10 a 18hs</strong>
-                <strong className="block">Maza 11, Almagro, CABA. </strong>
+                <strong className="block">Pedidos solo por WhatsApp.</strong>
             </h1>
             <h2 className="text-sm font-poppins">Sabor, arte y dulzura</h2>
             <div className="flex flex-col items-center gap-4">
