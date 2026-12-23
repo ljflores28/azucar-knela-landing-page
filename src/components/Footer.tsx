@@ -40,7 +40,7 @@ const Footer: React.FC<Props> = ({ id }): JSX.Element => {
               <span className="sr-only">Pedidos:</span>
               <PiWhatsappLogoDuotone className="inline text-2xl" aria-hidden="true" />
               <a href="https://wa.me/5491167953259" className="ml-2">
-                Pedidos solo por WhatsApp
+                Pedidos por WhatsApp
               </a>
             </li>
           </ul>
