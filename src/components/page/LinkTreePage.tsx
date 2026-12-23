@@ -24,6 +24,18 @@ const buttonsLinktree : buttonType[] = [
     {
       "href": "https://api.whatsapp.com/send?phone=5491167953259&text=🖐️ Hola! Quisiera hacerles una consulta.",
       "text": "Consultas y pedidos personalizados."
+    },
+    {
+      "href": "https://mpago.li/1dhfyMb",
+      "text": "Visitanos en Pedidos Ya."
+    },
+    {
+      "href": "https://www.rappi.com.ar/restaurantes/214908-azucar-y-knela",
+      "text": "Visitanos en Rappi."
+    },
+    {
+      "href": "http://mpago.li/2Sn1Myp",
+      "text": "Visitanos en Mercado Pago delivery."
     }
   ]
 
